@@ -5,7 +5,7 @@
 This is the official repository for the paper **"ProSR: Semantic-Prototype-Guided Discrete Modeling for Physically Consistent SAR Super-Resolution"** (Accepted to ECCV 2026).
 
 ## 🚀 News
-The curated dataset is publicly available in [this repository](https://huggingface.co/datasets/bw0826/umbra_SAR_SR_dataset).
+The curated dataset is publicly available in [this repository](https://huggingface.co/datasets/bw0826/SAR-UMBRA-x4).
 
 ## 📖 Overview
 Synthetic Aperture Radar (SAR) super-resolution (SR) is a challenging task due to the severe scale ambiguity and speckle noise inherent in SAR imaging. Conventional methods often struggle to preserve the physically consistent local scattering structures, leading to blurry edges or structural distortion.
