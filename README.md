@@ -1,6 +1,8 @@
 # ProSR: Semantic-Prototype-Guided Discrete Modeling for Physically Consistent SAR Super-Resolution
 
-This is the official repository for the paper **"ProSR: Semantic-Prototype-Guided Discrete Modeling for Physically Consistent SAR Super-Resolution"**.
+[![arXiv](https://img.shields.io/badge/arXiv-2609.02377-B31B1B.svg)](https://arxiv.org/abs/2609.02377)
+
+This is the official repository for the paper **"ProSR: Semantic-Prototype-Guided Discrete Modeling for Physically Consistent SAR Super-Resolution"** (Accepted to ECCV 2026).
 
 ## 🚀 News
 The curated dataset will be publicly available in [this repository](https://huggingface.co/datasets/bw0826/umbra_SAR_SR_dataset) soon.
@@ -17,6 +19,17 @@ To address these issues, we propose **ProSR**, a novel framework that leverages 
 The experiments in our work are conducted on a curated, physically consistent SAR super-resolution dataset. 
 - The dataset is derived from the commercially available high-resolution SAR imagery provided by the **Umbra Open Data Program**. 
 - The pre-processed paired dataset (HR and LR) for training and evaluation will be released.
+
+## 📌 Citation
+If you find our work helpful for your research, please consider citing our paper:```bibtex
+@inproceedings{kim2026prosr,
+title={ProSR: Semantic-Prototype-Guided Discrete Modeling for Physically Consistent SAR Super-Resolution},
+author={Kim, Byoungwoo and Kim, Munchurl},
+booktitle={European Conference on Computer Vision (ECCV)},
+year={2026}
+}
+
+
 
 ## Acknowledgements
 This dataset is a curated version of the data provided by the **Umbra Open Data Program**. The original raw Synthetic Aperture Radar (SAR) imagery was accessed via the [Umbra Open Data on AWS Registry](https://registry.opendata.aws/umbra-open-data/). 
