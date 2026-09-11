@@ -6,6 +6,7 @@ This is the official repository for the paper **"ProSR: Semantic-Prototype-Guide
 
 ## 🚀 News
 The curated dataset is publicly available in [this repository](https://huggingface.co/datasets/bw0826/SAR-UMBRA-x4).
+(Code is not available, but the dataset is available)
 
 ## 📖 Overview
 Synthetic Aperture Radar (SAR) super-resolution (SR) is a challenging task due to the severe scale ambiguity and speckle noise inherent in SAR imaging. Conventional methods often struggle to preserve the physically consistent local scattering structures, leading to blurry edges or structural distortion.
@@ -13,7 +14,7 @@ Synthetic Aperture Radar (SAR) super-resolution (SR) is a challenging task due t
 To address these issues, we propose **ProSR**, a novel framework that leverages **Semantic-Prototype-Guided Discrete Modeling**. 
 - **Discrete Structural Constraints:** We introduce discrete modeling to mitigate the SAR-specific LR ambiguity, preserving the physical consistency of reconstructed SAR images.
 - **Semantic-Prototype Guidance:** By utilizing semantic prototypes, ProSR effectively guides the SR process to reconstruct high-fidelity structural details without severe distortion.
-- **Superior Performance:** ProSR significantly improves the performance over the strongest baseline by 4.59%p in MSTAR ATR accuracy, demonstrating its practical effectiveness.
+- **Superior Performance:** ProSR significantly improves the performance over the strongest baseline by 4.21%p in MSTAR ATR accuracy, demonstrating its practical effectiveness.
 
 ## 📊 Dataset
 The experiments in our work are conducted on a curated, physically consistent SAR super-resolution dataset. 
