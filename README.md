@@ -23,10 +23,12 @@ The experiments in our work are conducted on a curated, physically consistent SA
 ## 📌 Citation
 If you find our work helpful for your research, please consider citing our paper:```bibtex
 @inproceedings{kim2026prosr,
-title={ProSR: Semantic-Prototype-Guided Discrete Modeling for Physically Consistent SAR Super-Resolution},
-author={Kim, Byoungwoo and Kim, Munchurl},
-booktitle={European Conference on Computer Vision (ECCV)},
-year={2026}
+  title={ProSR: Semantic-Prototype-Guided Discrete Modeling for Physically Consistent SAR Super-Resolution},
+  author={Kim, Byoungwoo and Kim, Munchurl},
+  booktitle={European Conference on Computer Vision},
+  pages={527--546},
+  year={2026},
+  organization={Springer}
 }
 
 
